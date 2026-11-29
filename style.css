@@ -1,0 +1,637 @@
+html {
+  scroll-behavior: smooth;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  background-color: #faf6ee;
+  color: #173f35;
+  font-family: Arial, sans-serif;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+a:focus-visible {
+  outline: 3px solid #d4af37;
+  outline-offset: 4px;
+}
+
+main a:focus-visible {
+  outline-color: #173f35;
+}
+
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+.header {
+  background-color: #173f35;
+  color: #ffffff;
+  padding: 20px 0;
+}
+
+/* Flexbox: расположение элементов шапки */
+.header-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+}
+
+.logo {
+  font-size: 24px;
+  font-weight: bold;
+}
+
+/* Flexbox: горизонтальное меню */
+.nav {
+  display: flex;
+  gap: 25px;
+}
+
+.nav a {
+  transition: color 0.3s;
+}
+
+.nav a:hover {
+  color: #d4af37;
+}
+
+.order-button {
+  background-color: #b52d3a;
+  padding: 12px 20px;
+  border-radius: 8px;
+  transition: background-color 0.3s;
+}
+
+.order-button:hover {
+  background-color: #90232d;
+}
+
+.hero {
+  padding: 60px 0;
+}
+
+/* Grid: главный экран в две колонки */
+.hero-container {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 40px;
+  align-items: center;
+}
+
+.hero-image {
+  width: 100%;
+  height: 450px;
+  object-fit: cover;
+  border-radius: 20px;
+  object-position: center top;
+}
+
+/* Flexbox: вертикальное расположение текста и кнопки */
+.hero-content {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  align-items: flex-start;
+}
+
+.hero-label {
+  color: #b52d3a;
+  font-size: 18px;
+  font-weight: bold;
+  letter-spacing: 2px;
+}
+
+.hero-content h1 {
+  font-size: 48px;
+  line-height: 1.2;
+}
+
+.hero-content p {
+  font-size: 18px;
+  line-height: 1.6;
+}
+
+.hero-button {
+  background-color: #b52d3a;
+  color: #ffffff;
+  padding: 15px 25px;
+  border-radius: 8px;
+  font-weight: bold;
+  transition: background-color 0.3s;
+}
+
+.hero-button:hover {
+  background-color: #90232d;
+}
+
+.catalog {
+  padding: 60px 0;
+}
+
+.catalog-title {
+  font-size: 36px;
+  text-align: center;
+  margin-bottom: 15px;
+}
+
+.catalog-description {
+  text-align: center;
+  font-size: 18px;
+  margin-bottom: 40px;
+}
+
+/* Grid: адаптивная сетка карточек товаров */
+.catalog-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 30px;
+}
+
+/* Flexbox: вертикальная структура карточки */
+.product-card {
+  display: flex;
+  flex-direction: column;
+  background-color: #ffffff;
+  border-radius: 15px;
+  overflow: hidden;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+  transition:
+    transform 0.3s,
+    box-shadow 0.3s;
+}
+
+.product-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+}
+
+.product-image {
+  width: 100%;
+  height: 250px;
+  object-fit: cover;
+}
+
+/* Flexbox: расположение содержимого карточки */
+.product-content {
+  display: flex;
+  flex-direction: column;
+  flex-grow: 1;
+  gap: 12px;
+  padding: 20px;
+}
+
+.product-content h3 {
+  font-size: 22px;
+}
+
+.product-content p {
+  color: #666666;
+  font-size: 16px;
+  line-height: 1.5;
+}
+
+.product-price {
+  font-size: 24px;
+  font-weight: bold;
+  color: #173f35;
+  margin-top: auto;
+}
+
+.product-button {
+  background-color: #b52d3a;
+  color: #ffffff;
+  border: none;
+  border-radius: 8px;
+  padding: 12px 20px;
+  font-size: 16px;
+  cursor: pointer;
+  transition: background-color 0.3s;
+  text-align: center;
+}
+
+.product-button:hover {
+  background-color: #90232d;
+}
+
+.about {
+  background-color: #e8ede5;
+  padding: 60px 0;
+}
+
+/* Grid: фотография слева, текст справа */
+.about-container {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  align-items: center;
+  gap: 50px;
+}
+
+.about-image {
+  width: 100%;
+  height: 400px;
+  object-fit: cover;
+  border-radius: 20px;
+}
+
+/* Flexbox: вертикальное расположение текста */
+.about-content {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.about-label {
+  color: #b52d3a;
+  font-size: 14px;
+  font-weight: bold;
+  letter-spacing: 2px;
+}
+
+.about-content h2 {
+  font-size: 36px;
+  line-height: 1.2;
+}
+
+.about-content p {
+  font-size: 18px;
+  line-height: 1.6;
+}
+
+.advantages {
+  padding: 60px 0;
+}
+
+.advantages-title {
+  font-size: 36px;
+  text-align: center;
+  margin-bottom: 15px;
+}
+
+.advantages-description {
+  font-size: 18px;
+  text-align: center;
+  margin-bottom: 40px;
+}
+
+/* Flexbox: расположение преимуществ в ряд с переносом */
+.advantages-list {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 25px;
+}
+
+/* Flexbox: вертикальное расположение и центрирование содержимого карточки */
+.advantage-card {
+  flex: 1 1 220px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 15px;
+  text-align: center;
+  background-color: #ffffff;
+  padding: 30px 20px;
+  border-radius: 15px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+}
+
+/* Flexbox: иконка по центру */
+.advantage-icon {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 75px;
+  height: 75px;
+  background-color: #e8ede5;
+  border-radius: 50%;
+  font-size: 36px;
+}
+
+.advantage-card h3 {
+  font-size: 22px;
+}
+
+.advantage-card p {
+  font-size: 16px;
+  line-height: 1.5;
+  color: #666666;
+}
+
+.footer {
+  background-color: #173f35;
+  color: #ffffff;
+  padding: 50px 0 20px;
+}
+
+/* Flexbox: расположение колонок подвала */
+.footer-container {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 40px;
+}
+
+/* Flexbox: вертикальное расположение информации */
+.footer-info,
+.footer-links,
+.footer-contacts {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  flex: 1 1 220px;
+}
+
+.footer-info p {
+  max-width: 300px;
+  line-height: 1.6;
+}
+
+.footer h2 {
+  font-size: 20px;
+  color: #d4af37;
+}
+
+/* Flexbox: вертикальное расположение навигационных ссылок */
+.footer-nav {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.footer a {
+  transition: color 0.3s;
+}
+
+.footer a:hover {
+  color: #d4af37;
+}
+
+.footer-bottom {
+  border-top: 1px solid rgba(255, 255, 255, 0.2);
+  margin-top: 40px;
+  padding-top: 20px;
+  text-align: center;
+  font-size: 14px;
+  color: #d5e0d9;
+}
+
+.project-note {
+  margin-top: 10px;
+  font-size: 12px;
+  color: #d5e0d9;
+}
+
+.reviews {
+  background-color: #e8ede5;
+  padding: 60px 0;
+}
+
+.reviews-title {
+  font-size: 36px;
+  text-align: center;
+  margin-bottom: 15px;
+}
+
+.reviews-description {
+  font-size: 18px;
+  text-align: center;
+  margin-bottom: 40px;
+}
+
+/* Grid: сетка отзывов из трёх колонок */
+.reviews-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 25px;
+}
+
+/* Flexbox: вертикальная структура отзыва */
+.review-card {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  background-color: #ffffff;
+  padding: 25px;
+  border-radius: 15px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+}
+
+.review-stars {
+  color: #b68a18;
+  font-size: 24px;
+  letter-spacing: 3px;
+}
+
+.review-text {
+  font-size: 16px;
+  line-height: 1.6;
+  color: #666666;
+}
+
+/* Flexbox: горизонтальное расположение аватарки и имени */
+.review-author {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-top: auto;
+}
+
+/* Flexbox: центрирование буквы внутри аватарки */
+.review-avatar {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 45px;
+  height: 45px;
+  background-color: #173f35;
+  color: #ffffff;
+  border-radius: 50%;
+  font-size: 20px;
+  font-weight: bold;
+}
+
+.review-author h3 {
+  font-size: 18px;
+}
+
+.reviews-note {
+  margin-top: 20px;
+  text-align: center;
+  font-size: 14px;
+  color: #666666;
+}
+
+@media (max-width: 1023px) {
+  .header-container {
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+
+  .nav {
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 15px;
+  }
+
+  .hero-container,
+  .about-container {
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+    gap: 25px;
+  }
+
+  .hero-content h1 {
+    font-size: 36px;
+  }
+
+  .hero-image,
+  .about-image {
+    height: 350px;
+  }
+
+  .catalog-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 20px;
+  }
+
+  .advantage-card {
+    flex: 1 1 calc(50% - 25px);
+  }
+  .reviews-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 20px;
+  }
+  
+  /* Grid: последний отзыв занимает всю ширину сетки */
+  .review-card:last-child {
+    grid-column: 1 / -1;
+  }
+
+  .footer-container {
+    gap: 25px;
+  }
+}
+
+@media (max-width: 639px) {
+  .container {
+    padding: 0 15px;
+  }
+
+  .header-container {
+    flex-direction: column;
+    gap: 15px;
+  }
+
+  .logo {
+    font-size: 22px;
+  }
+
+  .nav {
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 15px;
+    font-size: 14px;
+  }
+
+  .hero,
+  .catalog,
+  .about,
+  .advantages {
+    padding: 40px 0;
+  }
+
+  .hero-container,
+  .about-container {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 25px;
+  }
+
+  .hero-content {
+    align-items: center;
+    text-align: center;
+  }
+
+  .hero-content h1 {
+    font-size: 30px;
+  }
+
+  .hero-image,
+  .about-image {
+    height: 300px;
+  }
+
+  .hero-content p,
+  .about-content p {
+    font-size: 16px;
+  }
+
+  .catalog-title,
+  .about-content h2,
+  .advantages-title {
+    font-size: 28px;
+  }
+
+  .catalog-description,
+  .advantages-description {
+    font-size: 16px;
+  }
+
+  .catalog-grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .product-image {
+    height: 280px;
+  }
+
+  .about-content {
+    text-align: center;
+  }
+
+  .advantage-card {
+    flex: 1 1 100%;
+  }
+  .reviews {
+    padding: 40px 0;
+  }
+
+  .reviews-title {
+    font-size: 28px;
+  }
+
+  .reviews-description {
+    font-size: 16px;
+  }
+
+  .reviews-grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .review-card {
+    padding: 20px;
+  }
+
+  .footer-container {
+    flex-direction: column;
+    text-align: center;
+    gap: 30px;
+  }
+
+  .footer-info,
+  .footer-links,
+  .footer-contacts {
+    flex: 0 1 auto;
+    align-items: center;
+  }
+}
